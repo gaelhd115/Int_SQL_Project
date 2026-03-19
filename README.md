@@ -61,7 +61,7 @@ The final query then groups customers by segment and summarizes performance data
 
 ***Visualization***
 
-<img src="images/1_customer_segmentation.png" width="100%">
+<img src="./images/1_customer_segmentation.png" width="100%">
 
 ***Key Findings***
 
@@ -91,7 +91,7 @@ In the Cohort Analysis Approach, I am pulling from the <span style="color:#00b8b
 | 2023 | $12,890,580.84 | 5,890 |
 | 2024 | $2,764,779.66 | 1,402 |
 
-<img src="images/2_cohort_analysis.png" width="100%">
+<img src="./images/2_cohort_analysis.png" width="100%">
 
 ***Key Findings***
 
@@ -112,10 +112,10 @@ In the last query, I aggregated the processed data to produce insights into each
 
 ***Visualization***
 
-<img src="images/3_retention_analysis1.png" width="100%">
+<img src="./images/3_retention_analysis1.png" width="100%">
 
 
-<img src="images/3_retention_analysis2.png" width="100%">
+<img src="./images/3_retention_analysis2.png" width="100%">
 
 ***Key Findings***
 
